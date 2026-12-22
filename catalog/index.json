@@ -340,6 +340,108 @@
         "static",
         "firefly"
       ]
+    },
+    {
+      "id": "xvshifu/antigravity-dark",
+      "name": "Antigravity 深空像素",
+      "version": "1.0.0",
+      "author": {
+        "name": "XVSHIFU",
+        "github": "XVSHIFU"
+      },
+      "source": "https://github.com/XVSHIFU/pebrel-themes",
+      "license": "MIT",
+      "archive": {
+        "url": "https://github.com/XVSHIFU/pebrel-themes/releases/download/v1.2.0/antigravity-dark.pebrel-theme.zip",
+        "sha256": "098093153e6d324584c9aaaae4222476ffdec3dbc7ba4fc791fe5fd1b15e2d0c",
+        "bytes": 136713
+      },
+      "unpacked_bytes": 136355,
+      "video_bytes": 0,
+      "description": "深空宇宙底色（#0b0e14）与高对比六阶霓虹像素光谱。纯配色主题，无背景图。",
+      "preview": "https://raw.githubusercontent.com/XVSHIFU/pebrel-themes/v1.2.0/themes/antigravity-dark/preview.png",
+      "tags": [
+        "dark",
+        "colors-only",
+        "antigravity"
+      ]
+    },
+    {
+      "id": "xvshifu/antigravity-light",
+      "name": "Antigravity 空气极光",
+      "version": "1.0.0",
+      "author": {
+        "name": "XVSHIFU",
+        "github": "XVSHIFU"
+      },
+      "source": "https://github.com/XVSHIFU/pebrel-themes",
+      "license": "MIT",
+      "archive": {
+        "url": "https://github.com/XVSHIFU/pebrel-themes/releases/download/v1.2.0/antigravity-light.pebrel-theme.zip",
+        "sha256": "4f7a6feaf913cbe6e8c3b89c748910e4335a0200c67a91a090cc79068d5518eb",
+        "bytes": 123485
+      },
+      "unpacked_bytes": 123127,
+      "video_bytes": 0,
+      "description": "极净空气冷白（#fbfcfe）、石墨正文与引力蓝交互。纯配色主题，无背景图，兼容 TUI 反色。",
+      "preview": "https://raw.githubusercontent.com/XVSHIFU/pebrel-themes/v1.2.0/themes/antigravity-light/preview.png",
+      "tags": [
+        "light",
+        "colors-only",
+        "antigravity"
+      ]
+    },
+    {
+      "id": "xvshifu/antigravity-aurora-dark",
+      "name": "Antigravity 极光深空",
+      "version": "1.0.0",
+      "author": {
+        "name": "XVSHIFU",
+        "github": "XVSHIFU"
+      },
+      "source": "https://github.com/XVSHIFU/pebrel-themes",
+      "license": "MIT AND CC0-1.0",
+      "archive": {
+        "url": "https://github.com/XVSHIFU/pebrel-themes/releases/download/v1.2.0/antigravity-aurora-dark.pebrel-theme.zip",
+        "sha256": "857959a5677ccf66ef4fc754887613a708ba9e3bbc3836be6d19ae557ddbf4cb",
+        "bytes": 1157273
+      },
+      "unpacked_bytes": 1156797,
+      "video_bytes": 0,
+      "description": "深空极光边缘光晕、失重 8-bit 像素点与右下角克制彩虹 A 暗纹（程序化生成 2560×1440 背景）。",
+      "preview": "https://raw.githubusercontent.com/XVSHIFU/pebrel-themes/v1.2.0/themes/antigravity-aurora-dark/preview.png",
+      "tags": [
+        "dark",
+        "static",
+        "aurora",
+        "antigravity"
+      ]
+    },
+    {
+      "id": "xvshifu/antigravity-aurora-light",
+      "name": "Antigravity 极光空气",
+      "version": "1.0.0",
+      "author": {
+        "name": "XVSHIFU",
+        "github": "XVSHIFU"
+      },
+      "source": "https://github.com/XVSHIFU/pebrel-themes",
+      "license": "MIT AND CC0-1.0",
+      "archive": {
+        "url": "https://github.com/XVSHIFU/pebrel-themes/releases/download/v1.2.0/antigravity-aurora-light.pebrel-theme.zip",
+        "sha256": "4cdf13644977f9f18fa95b9a44bb76deef7323ec38645e4d2173461c124038f2",
+        "bytes": 1345072
+      },
+      "unpacked_bytes": 1344596,
+      "video_bytes": 0,
+      "description": "空气冷白画布配四色边缘极光晕与右侧倾斜彩色微胶囊粒子（程序化生成 2560×1440 背景）。",
+      "preview": "https://raw.githubusercontent.com/XVSHIFU/pebrel-themes/v1.2.0/themes/antigravity-aurora-light/preview.png",
+      "tags": [
+        "light",
+        "static",
+        "aurora",
+        "antigravity"
+      ]
     }
   ]
 }
